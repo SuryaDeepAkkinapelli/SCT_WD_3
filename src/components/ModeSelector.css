@@ -1,0 +1,47 @@
+.mode-selector {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+}
+
+.mode-selector__tabs {
+  display: flex;
+  gap: 8px;
+}
+
+.mode-selector__difficulty {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.mode-selector__diff-label {
+  font-size: 12px;
+  color: #888780;
+}
+
+.mode-tab,
+.diff-tab {
+  padding: 6px 18px;
+  font-size: 13px;
+  font-weight: 500;
+  border: 1px solid #d3d1c7;
+  border-radius: 99px;
+  background: transparent;
+  color: #5f5e5a;
+  cursor: pointer;
+  transition: all 0.14s;
+}
+
+.mode-tab:hover:not(.mode-tab--active),
+.diff-tab:hover:not(.diff-tab--active) {
+  background: #f5f3fc;
+}
+
+.mode-tab--active,
+.diff-tab--active {
+  background: #2c2c2a;
+  color: #ffffff;
+  border-color: #2c2c2a;
+}

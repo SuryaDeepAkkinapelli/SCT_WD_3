@@ -1,0 +1,39 @@
+.scoreboard {
+  display: flex;
+  gap: 12px;
+}
+
+.scoreboard__card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+  padding: 10px 24px;
+  background: #f5f3fc;
+  border-radius: 10px;
+  min-width: 76px;
+}
+
+.scoreboard__label {
+  font-size: 12px;
+  font-weight: 500;
+  color: #888780;
+}
+
+.scoreboard__label--draw {
+  color: #888780;
+}
+
+.scoreboard__card--x .scoreboard__label {
+  color: #534ab7;
+}
+
+.scoreboard__card--o .scoreboard__label {
+  color: #d85a30;
+}
+
+.scoreboard__value {
+  font-size: 24px;
+  font-weight: 500;
+  color: #2c2c2a;
+}
